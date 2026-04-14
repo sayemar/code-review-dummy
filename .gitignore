@@ -1,0 +1,15 @@
+# Ignore .env file
+.env
+
+# Ignore all ipynb (Jupyter Notebook) files
+*.ipynb
+
+# Ignore all pycache directories
+__pycache__/
+
+# Ignore pycache directories in all subdirectories
+*/__pycache__/
+
+**/node_modules/
+
+**/virt/
