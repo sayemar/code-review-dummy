@@ -1,0 +1,17 @@
+SERVER = ""
+MODEL_INFO_URL = ""
+API_KEY = ""
+TEXT_PROMPT_URL = ""
+
+# --------------------------------
+# Database Config
+# --------------------------------
+ 
+HOST = 
+PORT = 
+USER = 
+PASS = 
+DATABASE = ""
+
+'SECRET_KEY' = ""  # 16-byte secret key for AES
+'IV' = ""  # 16-byte IV (Initialization Vector)
